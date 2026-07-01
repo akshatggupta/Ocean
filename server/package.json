@@ -1,0 +1,21 @@
+{
+  "name": "oceandata-server",
+  "version": "1.0.0",
+  "description": "OceanData backend — real-time ocean data & AI chatbot",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "build": "echo 'No build step required'"
+  },
+  "dependencies": {
+    "@google/genai": "^1.47.0",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "groq-sdk": "^1.1.2",
+    "vite_react_shadcn_ts": "file:.."
+  }
+}
